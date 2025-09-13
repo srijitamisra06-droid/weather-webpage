@@ -1,0 +1,112 @@
+*{
+    margin:0;
+    padding: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(154, 154, 194, 0.692);
+}
+.container{
+    width:300px;
+    height:80px;
+    border-radius: 10px;
+    padding:30px;
+    background-color: rgba(255, 255, 255, 0.822);
+    padding: 35px;
+
+}
+.searchbox{
+     width:300px;
+    height:80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.searchbox input{
+    height:50px;
+    width:180px;
+    border-radius: 15px;
+    font-size: 20px;
+
+}
+.searchbox button{
+    height:45px;
+    width:90px;
+    color:rgb(0, 4, 255);
+    background-color: rgba(122, 188, 214, 0.767);
+    border-radius:15px ;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+font-weight: bold;
+font-size:15px ;
+}
+.searchbox button:hover{
+    color:white;
+    background-color: gray;
+}
+.weatherbody img{
+width:350px;
+height: 250px;
+padding-top: 50px;
+
+}
+.weatherbody{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.weatherbox{
+margin-block: 20px;
+text-align: center;
+
+}
+.tempareture{
+    font-weight: 800;
+    font-size: 40px;
+}
+.tempareture sup{
+    font-weight: 600;
+    font-size: 20px;
+}
+.description{
+    font-size: 30px;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+.weatherdetails{
+    width:100%;
+    display:flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    gap:10px;
+}
+.humidity,.wind{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    border:2px solid black;
+    color:black;
+    background-color: rgba(255, 255, 255, 0.637);
+    border-radius: 10px;
+}
+.humidity{
+    margin-left: 15px;
+    padding-left: 8px;
+}
+.wind{
+    margin-right: 15px;
+}
+
+.weatherdetails .text{
+    margin:10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+

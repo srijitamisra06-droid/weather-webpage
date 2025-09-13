@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather website</title>
+    <link rel="stylesheet" href="app2.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="searchbox">
+                <input type="text" placeholder="Enter your location" class="inputbox">
+                <button class="searchbtn"> SEARCH</button>
+            </div>
+        </div>
+        <div class="weatherbody"> 
+            <img src="/images/none.jpeg" alt="" class="weatherimage">
+            <div class="weatherbox">
+                <p class="tempareture">0 <sup>°C</sup>
+                </p>
+                <p class="description">Not found</p>
+            </div>
+            <div class="weatherdetails">
+                <div class="humidity">
+                    <p>Humidity</p>
+                    <div class="text"><span id="humidity">0%</span></div>
+                </div>
+                 <div class="wind">
+                    <p>Windspeed</p>
+                    <div class="text"><span id="windspeed">0Km/h</span></div>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+    <script src="js2.js"></script>
+</body>
+</html>
